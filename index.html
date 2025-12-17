@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+            word-wrap: break-word;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 2rem;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;margin-top: 0;">
+        <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/Background-Changer-Template.git" target="_blank" class="">Open Template</a>
+    </p>
+    <div class="container">
+
+        <h1>Background Changer App</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+          In this project, you'll build a Background Changer app that displays a full-screen background image and allows you to change it by selecting different photos from your computer.
+<br><u><i>Here are the steps you need to follow:</i></u>
+
+        </p>
+        
+        
+
+       
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>
+                Step 1: Understand the Template Code
+            </b>
+
+            </b>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Download the Activity Template</li>
+            <li>
+                The template already includes:
+                <ul>
+                    <li>All necessary imports for <b>App, FloatLayout, Button, Image, Popup, FileChooserIconView</b></li>
+                    <li><b>BackgroundApp </b>class with <b>build()</b> method</li>
+                    <li>Background image widget covering full screen</li>
+                    <li>"Change Background" button positioned at the top</li>
+                    <li>Empty <b>open_filechooser()</b> method with nested <b>set_bg()</b> function</li>
+                </ul>
+            </li>
+        </ul>
+
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 2: Create File Chooser</b>
+
+        </p>
+
+        <ul style="font-size: 1.5rem;text-align: left;">
+          <li>
+            Inside <b>open_filechooser()</b> method, at the beginning, create: <b>chooser = FileChooserIconView(filters=['*.png', '*.jpg', '*.jpeg'])</b>
+          </li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 3: Create Popup</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>Inside <b>open_filechooser()</b> method, after creating <b>chooser</b>, create: <b>popup = Popup(title="Select Background Image", content=chooser, size_hint=(0.9, 0.9))</b></li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 4: Add Select Button</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Inside <b>open_filechooser()</b> method, after creating <b>popup</b>, create: <b>select_btn = Button(text="Set Background", size_hint=(1, 0.1))</b></li>
+            <li>Add button to chooser: <b>chooser.add_widget(select_btn)</b></li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 5: Implement set_bg Function</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Inside the <b>set_bg()</b> function, replace <b>pass</b> with: <b>if chooser.selection</b>:</li>
+            <li>
+                Inside the if block, set background source: 
+                <br><b>self.bg.source = chooser.selection[0]</b>
+            </li>
+            <li>
+                Close the popup: 
+<br><b>popup.dismiss()</b>
+
+            </li>
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 6: Bind Select Button</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>
+              Create three buttons with custom images:
+              Inside <b>open_filechooser()</b> method, after defining <b>set_bg</b> function and before opening popup, add: <b>select_btn.bind(on_press=set_bg)</b>
+            </li>
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 7: Open the Popup</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>
+                Inside <b>open_filechooser()</b> method, at the end, add: <b>popup.open()</b>
+            </li>
+        </ul>
+
+
+        
+
+        
+
+      
+        
+
+
+
+       
+       
+    
+
+
+
+        <!-- <br><img style="width: 60%;" src="./images/Image_28.png" alt="" class=""> -->
+
+        <div style="display: flex; justify-content: center;margin-bottom: 2%; gap: 10%;">
+            <a href="https://waytosucceed.github.io/PY_projectshare/" target="_blank" class="button">👉 STEPS FOR
+                SUBMITTING PROJECT</a>
+            <!-- <a href="https://github.com/WayToSucceed-Coding/Class-40-Project-Template.git" target="_blank"
+                class="button">👉 CLICK TO GET IMAGES</a> -->
+        </div>
+        <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div>
+
+        <!-- Hidden Images -->
+
+        <img style="width: 60%;" src="1.gif" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
